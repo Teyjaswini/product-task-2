@@ -1,0 +1,42 @@
+<mat-card class="mt-3">
+
+    <form #ProductForm="ngForm" (ngSubmit)="newstudentsubmit()">
+
+        <div class="form-group">
+            <label for="PName">Product Name</label>
+
+            <input
+                type="text"
+                ngModel
+                #pName="ngModel"
+                name="pName"
+                required
+                class="form-control">
+        </div>
+
+        <div class="form-group">
+            <label for="pdetail">Product Details</label>
+
+            <textarea
+                rows="3"
+                class="form-control"
+                ngModel
+                name="Pdetail"
+                required>
+            </textarea>
+        </div>
+
+        <button
+            type="submit"
+            mat-raised-button
+            color="primary"
+            [disabled]="ProductForm.invalid"
+            class="btn-block">
+
+            Add Product
+
+        </button>
+
+    </form>
+
+</mat-card>

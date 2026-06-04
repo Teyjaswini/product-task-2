@@ -1,0 +1,35 @@
+<mat-card>
+    <mat-card-title>
+        <h1>{{item.pName}}</h1>
+    </mat-card-title>
+
+    <mat-card-content>
+        <p>{{item.Pdetail}}</p>
+        <strong>{{item.pStatus}}</strong>
+    </mat-card-content>
+
+    <mat-card-actions>
+        <p>
+            <button
+                mat-raised-button
+                (click)="onStatusUpdate(item.pId, StatusEnum.Inprogress)"
+                color="primary">
+                InProgress
+            </button>
+
+            <button
+                mat-raised-button
+                (click)="onStatusUpdate(item.pId, StatusEnum.Dispatch)"
+                color="accent">
+                Dispatch
+            </button>
+
+            <button
+                mat-raised-button
+                (click)="onStatusUpdate(item.pId, StatusEnum.Delivered)"
+                color="warn">
+                Delivered
+            </button>
+        </p>
+    </mat-card-actions>
+</mat-card>
